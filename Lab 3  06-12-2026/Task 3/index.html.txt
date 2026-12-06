@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hall Seat Application Form</title>
+</head>
+<body>
+
+<h2 align="center">Rajshahi University of Engineering &amp; Technology<br>Hall Seat Application Form</h2>
+
+<form>
+<table border="1" cellpadding="6" cellspacing="0" align="center" width="600">
+  <tr>
+    <td>Name</td>
+    <td colspan="3"><input type="text" name="name" size="40"></td>
+  </tr>
+  <tr>
+    <td>Father's Name</td>
+    <td><input type="text" name="father"></td>
+    <td>Mother's Name</td>
+    <td><input type="text" name="mother"></td>
+  </tr>
+  <tr>
+    <td>Roll No.</td>
+    <td><input type="text" name="roll"></td>
+    <td>Registration No.</td>
+    <td><input type="text" name="reg"></td>
+  </tr>
+  <tr>
+    <td>Department</td>
+    <td>
+      <select name="dept">
+        <option>ETE</option>
+        <option>EEE</option>
+        <option>CSE</option>
+      </select>
+    </td>
+    <td>Year/Semester</td>
+    <td>
+      <select name="year">
+        <option>1st Year</option>
+        <option>2nd Year</option>
+        <option>3rd Year</option>
+        <option>4th Year</option>
+      </select>
+    </td>
+  </tr>
+  <tr>
+    <td>Gender</td>
+    <td>
+      <input type="radio" name="gender"> Male
+      <input type="radio" name="gender"> Female
+    </td>
+    <td>Date of Birth</td>
+    <td><input type="date" name="dob"></td>
+  </tr>
+  <tr>
+    <td>Phone</td>
+    <td><input type="tel" name="phone"></td>
+    <td>Email</td>
+    <td><input type="email" name="email"></td>
+  </tr>
+  <tr>
+    <td>Preferred Hall</td>
+    <td>
+      <select name="hall">
+        <option>Hall 1</option>
+        <option>Hall 2</option>
+        <option>Hall 3</option>
+      </select>
+    </td>
+    <td>Seat Type</td>
+    <td>
+      <input type="radio" name="seat"> Single
+      <input type="radio" name="seat"> Shared
+    </td>
+  </tr>
+  <tr>
+    <td>Previous CGPA</td>
+    <td colspan="3"><input type="text" name="cgpa" size="10"></td>
+  </tr>
+  <tr>
+    <td>Address</td>
+    <td colspan="3"><textarea name="address" rows="3" cols="45"></textarea></td>
+  </tr>
+  <tr>
+    <td>Guardian's Name</td>
+    <td><input type="text" name="gname"></td>
+    <td>Guardian's Phone</td>
+    <td><input type="tel" name="gphone"></td>
+  </tr>
+  <tr>
+    <td colspan="4">
+      <input type="checkbox" name="agree"> I declare that all the information above is true.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4" align="center">
+      <input type="submit" value="Apply">
+      <input type="reset" value="Reset">
+    </td>
+  </tr>
+</table>
+</form>
+
+</body>
+</html>
